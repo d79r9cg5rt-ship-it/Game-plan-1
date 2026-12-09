@@ -1,11 +1,11 @@
-# Oyun Tasarımı v1 (tek belge)
+# Oyun Tasarımı v2 (tek belge)
 
-Bu belge önceki tüm taslakları birleştirir (baskın v5, değerli eşyalar v2, silah listesi v8). **[VARSAYILAN]** işaretli değerler senin kararın değil, oynanınca ayarlanır.
+Bu belge önceki tüm taslakları birleştirir (baskın v5, değerli eşyalar v2, silah listesi v8). v2: güvenli cep ve görevler eklendi. **[VARSAYILAN]** işaretli değerler senin kararın değil, oynanınca ayarlanır.
 
 ---
 
 ## 1. Özet
-Oyuncu bir baskına girer, 2 haritayı sırayla geçer, eşya toplar ve son haritadan çıkar. Çıkarsa topladıkları kasaya geçer. Ölürse üzerindekileri kaybeder, kasa korunur.
+Oyuncu bir baskına girer, 2 haritayı sırayla geçer, eşya toplar ve son haritadan çıkar. Çıkarsa topladıkları kasaya geçer. Ölürse üzerindekileri kaybeder; kasa ve güvenli cep korunur. Görevler ölsen bile ilerler.
 
 Amaç: "Daha ileri gitsem mi, yoksa elimdekiyle çıksam mı?" gerilimi.
 
@@ -13,15 +13,15 @@ Amaç: "Daha ileri gitsem mi, yoksa elimdekiyle çıksam mı?" gerilimi.
 - **Harita 1 → Harita 2.** Geri dönüş yok, ara çıkış yok.
 - **Kapı:** Harita 1'de bir anahtar kartı bulunur, kapı onunla açılır.
 - **Çıkış:** Harita 2'de 3 çıkış var, biri hep açık. Çıkışta **15 saniye** beklenir, bu sırada düşman gelir.
-- **Ölüm:** Yükteki her şey (takılı silah ve parçalar dahil) kaybolur. **Kasadan bir şey gitmez.**
+- **Ölüm:** Yükteki her şey (takılı silah ve parçalar dahil) kaybolur. **Kasadan ve güvenli cepten bir şey gitmez.**
 - **Harita isimleri:** Harita 1 = Kuzey Vadi, Harita 2 = Terk Edilmiş Üs (şimdilik).
 
 ## 3. Döngü
-1. **Hazırlık:** Kasadan silah, zırh ve mermi seçilir.
+1. **Hazırlık:** Kasadan silah, zırh ve mermi seçilir. Görevlere bakılır.
 2. **Harita 1:** Eşya topla, anahtarı bul, kapıyı aç. Düşmanlar eşya düşürmez.
 3. **Harita 2:** Daha zor düşmanlar, daha değerli eşya. Düşmanlar eşya düşürür.
 4. **Çıkış:** 15 saniye dayan.
-5. **Sonuç:** Çıktıysan yük kasaya, öldüysen yük kaybolur.
+5. **Sonuç:** Çıktıysan yük kasaya, öldüysen yük kaybolur. Güvenli cep her durumda kasaya geçer. Görev ilerlemesi her durumda kalır.
 
 ## 4. Kasa ve tezgah
 - **Kasa:** Kalıcı depo. Kasa büyüdükçe yük slotu açılır. **[VARSAYILAN]**
@@ -30,7 +30,34 @@ Amaç: "Daha ileri gitsem mi, yoksa elimdekiyle çıksam mı?" gerilimi.
   - Silaha **ek parça takma ve sökme**.
   - **Tamir yok.** İleride tezgaha yeni işler eklenebilir.
 
-## 5. Eşyalar
+## 5. Güvenli cep
+Ölünce kaybolmayan küçük bir cep. Amaç: ölüm acısını azaltmak, oyuncu küsmesin.
+- **Boyut:** 1 yük **[VARSAYILAN]**
+- **Neler girer:** Sadece 1 yüklük eşyalar (değerli eşya, malzeme, mermi). Silah ve zırh girmez.
+- **Büyüme:** İleride görev ödülüyle 2 yüke çıkabilir **[VARSAYILAN]**
+- **Kullanım:** Baskın sırasında envanterden cebe taşınır. Cepteki eşya ölünce de çıkınca da kasaya geçer.
+
+## 6. Görevler
+Ölsen bile ilerleyen görevler. Amaç: kötü geçen baskında da bir şey kazanmak.
+- **Aynı anda 3 görev** açık olur **[VARSAYILAN]**
+- **İlerleme kalıcıdır:** Baskında yapılan iş ölsen bile sayılır.
+- **Ödül:** Görev bitince doğrudan kasaya gelir.
+- Görevin bir kısmı **çıkış ister** (ör. eşya teslimi), bir kısmı istemez. İkisi karışık verilir.
+
+### İlk görev listesi **[VARSAYILAN]**
+| Görev | Çıkış gerekir mi | Ödül |
+|---|---|---|
+| Harita 2'ye ulaş | Hayır | 60 hafif mermi |
+| 5 Milis etkisiz hale getir | Hayır | Vida seti x2 |
+| 3 sandık aç | Hayır | Bileklik |
+| Kapıyı 3 kez aç (3 baskın) | Hayır | Elektronik parça |
+| Kurt-19 ile 5 düşman etkisiz hale getir | Hayır | Tutamak |
+| 1 Ağır düşmanı etkisiz hale getir | Hayır | Çelik plaka |
+| İstihbarat dosyası teslim et | Evet | Güvenli cep +1 yük |
+| Veri diski x2 teslim et | Evet | Yüksek dereceli çip |
+| 3 kez başarılı çıkış yap | Evet | Susturucu |
+
+## 7. Eşyalar
 **Nadirlik:** Sıradan (gri), Nadir (mavi), Özel (mor), Efsanevi (altın).
 **Düşme:** Sandık ve masalar her iki haritada eşya verir. Düşman ganimeti sadece Harita 2'de.
 
@@ -64,7 +91,7 @@ Amaç: "Daha ileri gitsem mi, yoksa elimdekiyle çıksam mı?" gerilimi.
 |---|---|---|
 | Anahtar kartı | 0 | Harita 1 kapısını açar, kullanılınca kaybolur. |
 
-## 6. Silahlar
+## 8. Silahlar
 **Slotlar:** 1 ana silah (tabancalar hariç hepsi), 1 yan silah (tabancalar ve SMG'ler). SMG'ler iki slota da girer. **Yıpranma yok.**
 
 | Silah | Tür | Slot | Nadirlik | Yük | Hasar | Atış/sn | Şarjör | Menzil |
@@ -98,15 +125,17 @@ Sayılar **[VARSAYILAN]**.
 | Uzatılmış şarjör | Şarjör +%50 | Titan-12 hariç hepsi |
 | Tutamak | Geri tepme azalır | Arı, Nova-18, Kurt-19, Orion-100 |
 
-## 7. Düşmanlar
+## 9. Düşmanlar
 Milis, Pali, Nişancı, Ağır, Köpek. **Davranışları henüz yazılmadı.**
 
-## 8. İlk sürüm kapsamı
+## 10. İlk sürüm kapsamı
 - [ ] 2 harita, anahtarlı kapı, 3 çıkış
 - [ ] Yük, kasa, tezgah (yükseltme ve parça)
 - [ ] 15 sn çıkış, ölümde yük kaybı
 - [ ] 2 düşman türü
 - [ ] Eşyalar, 8 silah, mermi, ek parçalar
+- [ ] Güvenli cep (1 yük)
+- [ ] Görevler (3 açık görev, listeden)
 
-## 9. Açık konular
+## 11. Açık konular
 - Düşman davranışları
