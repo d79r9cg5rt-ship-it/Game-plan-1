@@ -1,0 +1,15 @@
+﻿Name,Ad,Kategori,Nadirlik,Yuk,Aciklama
+Bileklik,Bileklik,Degerli,Siradan,1,"Ucuz, sık çıkar."
+AltinSaat,Altın saat,Degerli,Siradan,1,
+GumusKolye,Gümüş kolye,Degerli,Nadir,1,
+VeriDiski,Veri diski,Degerli,Nadir,1,
+IstihbaratDosyasi,İstihbarat dosyası,Degerli,Ozel,1,Harita 2.
+AntikaTablo,Antika tablo,Degerli,Ozel,2,"Yükü fazla, değeri yüksek."
+ElmasKolye,Elmas kolye,Degerli,Efsanevi,1,Nadir.
+VidaSeti,Vida seti,Malzeme,Siradan,1,Yükseltme seviye 1.
+ElektronikParca,Elektronik parça,Malzeme,Nadir,1,Yükseltme seviye 2.
+YuksekDereceliCip,Yüksek dereceli çip,Malzeme,Ozel,1,Yükseltme seviye 3.
+CelikPlaka,Çelik plaka,Malzeme,Nadir,2,Zırh yükseltme.
+HafifZirh,Hafif zırh,Zirh,Siradan,2,
+AgirZirh,Ağır zırh,Zirh,Efsanevi,4,
+AnahtarKarti,Anahtar kartı,Gorev,Siradan,0,"Harita 1 kapısını açar, kullanılınca kaybolur."

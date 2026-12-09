@@ -1,0 +1,9 @@
+﻿Name,Ad,Tur,Slot,Nadirlik,Yuk,Hasar,SacmaSayisi,AtisHizi,Sarjor,Menzil,Mermi,Dusme
+Vektor9,Vektör-9,Tabanca,Yan,Siradan,1,18,1,3,12,25,HafifMermi,"Sandık, Milis"
+Boga,Boğa,AgirTabanca,Yan,Nadir,1,40,1,1.5,6,30,AgirTabancaMermisi,Harita 2 sandık
+Ari,Arı,SMG,AnaVeyaYan,Siradan,2,14,1,12,30,20,HafifMermi,"Sandık, masa"
+Nova18,Nova-18,AgirSMG,AnaVeyaYan,Nadir,2,18,1,9,25,25,HafifMermi,Harita 2 düşman (Milis)
+Titan12,Titan-12,Pompali,Ana,Nadir,3,12,8,1,6,10,Fisek,Harita 2 sandık
+Kurt19,Kurt-19,Tufek,Ana,Nadir,3,24,1,8,30,40,TufekMermisi,Harita 2 düşman (Pali)
+Mizrak90,Mızrak-90,KeskinNisanci,Ana,Ozel,4,90,1,0.8,5,100,KeskinNisanciMermisi,Harita 2 düşman (Nişancı)
+Orion100,Orion-100,LMG,Ana,Efsanevi,5,22,1,10,100,35,TufekMermisi,"Harita 2 düşman (Ağır), nadir"
