@@ -18,3 +18,19 @@
    - Esyalar.csv → `EsyaSatiri`
 
 Not: C++ dosyası henüz derlenmedi; ilk derlemede çıkan hatalar birlikte düzeltilecek. Sayılar varsayılandır, oynanınca ayarlanır.
+
+## Claude skill'leri (`.claude/`)
+Bu repo Claude Code ile açılınca aşağıdakiler otomatik yüklenir:
+- `.claude/skills/ue-*` (31 adet): Unreal 5.8 C++ skill'leri. Kaynak: [quodsoler/unreal-engine-skills](https://github.com/quodsoler/unreal-engine-skills), MIT lisanslı.
+- `.claude/skills/` içindeki diğer 19 skill: Unreal Blueprint, Behavior Tree, Enhanced Input, Niagara, paketleme; oyun AI'ı, oyun hissi, UI/UX, seviye tasarımı, kayıt sistemi, ses, performans; FPS, roguelike, hayatta kalma türleri; Steam yayınlama ve tasarım belgesi. Kaynak: [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills), Apache 2.0 lisanslı.
+- `.claude/settings.json`: Epic'in resmi **Unreal Engine Skills** eklentisini açar (`unreal-mcp`). Claude Code ilk açılışta kurmak için onay ister.
+- Lisans metinleri `.claude/ucuncu-taraf-lisanslar/` klasöründe.
+
+### Unreal MCP'yi çalıştırmak (laptopta)
+1. Unreal'da **ModelContextProtocol** ve **AllToolsets** eklentilerini aç (Edit → Plugins).
+2. Editör konsolunda `ModelContextProtocol.StartServer` komutunu çalıştır.
+3. Yine konsolda `ModelContextProtocol.GenerateClientConfig ClaudeCode` çalıştır. Bu, proje klasörüne `.mcp.json` dosyasını oluşturur.
+4. Windows'ta eklentinin başlangıç betiği için **Git for Windows** (Git Bash) kurulu olmalı.
+5. Claude Code'da `/mcp` ile bağlantıyı kontrol et, sonra "Sahnedeki actor'leri listele" diye dene.
+
+Uyarı: MCP açıkken Claude editörde doğrudan değişiklik yapabilir. Uzun bir çalışmadan önce projeyi kaydedip commit'le.
