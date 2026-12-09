@@ -1,6 +1,6 @@
 # Oyun Tasarımı v2 (tek belge)
 
-Bu belge önceki tüm taslakları birleştirir (baskın v5, değerli eşyalar v2, silah listesi v8). v2: güvenli cep ve görevler eklendi. **[VARSAYILAN]** işaretli değerler senin kararın değil, oynanınca ayarlanır.
+Bu belge önceki tüm taslakları birleştirir (baskın v5, değerli eşyalar v2, silah listesi v8). v2: güvenli cep ve görevler eklendi. v3: hikâye (arka plan) eklendi. **[VARSAYILAN]** işaretli değerler senin kararın değil, oynanınca ayarlanır.
 
 ---
 
@@ -137,5 +137,34 @@ Milis, Pali, Nişancı, Ağır, Köpek. **Davranışları henüz yazılmadı.**
 - [ ] Güvenli cep (1 yük)
 - [ ] Görevler (3 açık görev, listeden)
 
-## 11. Açık konular
+## 11. Hikâye (arka plan)
+**Kural:** Hikâye oynanışı değiştirmez. Kilitli bölüm, zorunlu ara sahne ya da hikâye yüzünden değişen kural yok. Okumayan da oyunu tam oynar; okuyan dünyayı daha iyi tanır.
+
+**Dünya:** Dağlık bir sınır bölgesi. İç savaştan sonra hükümet çekildi ve bölgeyi kapattı (**Yasak Bölge**). Bölgeyi milisler tutuyor. Dışarı çıkmanın tek yolu kaçakçılar.
+
+**Sen:** Bölgede mahsur kalmış bir yağmacı. Adın ve sesin yok. Hayatta kalmak ve bir gün bölgeden çıkabilmek için baskına girersin.
+
+**Usta:** Sığınağın sahibi, yaşlı bir tamirci. Kasa ve tezgah onun yerinde. Görevleri telsizden kısa cümlelerle verir. Tek konuşan karakter o.
+
+**Hikâye nasıl anlatılır (hepsi isteğe bağlı):**
+- **Usta'nın telsiz cümleleri:** Görev verirken ve baskın dönüşünde 1-2 cümle.
+- **Eşya açıklamaları:** Her değerli eşyanın kısa bir hikâyesi olur.
+- **Yağmacı günlükleri:** Haritalarda bulunan, ölmüş başka yağmacıların kısa notları. Yük kaplamaz, okununca kasadaki "Günlükler" sekmesine kaydolur.
+
+### Örnek metinler [VARSAYILAN]
+**Usta (ilk baskın öncesi):** "Vadi sessiz görünür, değildir. Al ne alacaksan, çık. Kahramanlık mezarlıkta işe yaramaz."
+
+**Usta (ölümden sonra):** "Cebindekini getirdin ya, o da bir şey. Otur, çay koydum."
+
+**Usta (başarılı çıkıştan sonra):** "Bak sen. Daha yaşıyoruz demek."
+
+**Altın saat:** "Arkasına bir isim kazınmış, yarısı silinmiş. Sahibi bunu satmayı hiç düşünmemiş belli."
+
+**İstihbarat dosyası:** "Milis devriye saatleri. Birileri bunun için çok para verir, birileri de bunu kaybettiği için ölür."
+
+**Günlük 1 (Kuzey Vadi):** "Üçüncü gün. Köpekleri duydum ama göremedim. Sandıktan iki kutu mermi çıktı. Yarın üsse gideceğim. Herkes oraya gitmeyin diyor, herkes oraya gidiyor."
+
+**Günlük 2 (Terk Edilmiş Üs):** "Kart çalıştı. Kapının arkası anlattıkları gibi değil, daha kötü. Çıkış ışığını görüyorum. On beş saniye. Sadece on beş saniye."
+
+## 12. Açık konular
 - Düşman davranışları
